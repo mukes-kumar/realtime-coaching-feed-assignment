@@ -3,14 +3,14 @@
 Welcome to the **Coaching Feed Application**, a real-time feed publishing and broadcasting system designed to connect coaches and clients with instant updates. 
 
 The application is split into two main layers:
-1. **Backend API (`web-scraper-api`)**: A robust, ultra-fast Express gateway featuring MongoDB persistence, a Redis caching tier, and real-time event broadcasting via Socket.IO.
-2. **Frontend client (`web-scraper-frontend`)**: A modern, high-performance Next.js application built with React and TailwindCSS that establishes persistent WebSockets to render feeds in real-time.
+1. **Backend API (`realtime-coaching-api`)**: A robust, ultra-fast Express gateway featuring MongoDB persistence, a Redis caching tier, and real-time event broadcasting via Socket.IO.
+2. **Frontend client (`realtime-coaching-frontend`)**: A modern, high-performance Next.js application built with React and TailwindCSS that establishes persistent WebSockets to render feeds in real-time.
 
 ---
 
 ## 🛠️ Tech Stack & Architecture
 
-### Backend (`web-scraper-api`)
+### Backend (`realtime-coaching-api`)
 * **Core**: Node.js & Express.js
 * **Database**: MongoDB (via Mongoose ODM)
 * **Caching**: Redis (TTL caching layer for ultra-fast wall reads)
@@ -18,7 +18,7 @@ The application is split into two main layers:
 * **Logging & Styling**: Chalk
 * **Validations**: Joi
 
-### Frontend (`web-scraper-frontend`)
+### Frontend (`realtime-coaching-frontend`)
 * **Framework**: Next.js (App Router)
 * **View Library**: React 19
 * **Styling**: TailwindCSS 4 & PostCSS
@@ -46,11 +46,11 @@ Open your terminal in the project root directory (`SYNCUP-Assignment`).
 
 ---
 
-### 🟢 Running the Backend API (`web-scraper-api`)
+### 🟢 Running the Backend API (`realtime-coaching-api`)
 
 1. **Navigate to the backend directory**:
    ```bash
-   cd web-scraper-api
+   cd realtime-coaching-api
    ```
 
 2. **Install dependencies**:
@@ -59,7 +59,7 @@ Open your terminal in the project root directory (`SYNCUP-Assignment`).
    ```
 
 3. **Configure Environment Variables**:
-   Create a `.env` file in the `web-scraper-api` directory by copying the example template:
+   Create a `.env` file in the `realtime-coaching-api` directory by copying the example template:
    ```bash
    cp .env.example .env
    ```
@@ -101,12 +101,12 @@ Open your terminal in the project root directory (`SYNCUP-Assignment`).
 
 ---
 
-### 🔵 Running the Frontend Client (`web-scraper-frontend`)
+### 🔵 Running the Frontend Client (`realtime-coaching-frontend`)
 
 1. **Navigate to the frontend directory**:
    * From the root directory:
      ```bash
-     cd web-scraper-frontend
+     cd realtime-coaching-frontend
      ```
 
 2. **Install dependencies**:
@@ -115,7 +115,7 @@ Open your terminal in the project root directory (`SYNCUP-Assignment`).
    ```
 
 3. **Configure Environment Variables**:
-   Create a `.env.local` file in the `web-scraper-frontend` directory:
+   Create a `.env.local` file in the `realtime-coaching-frontend` directory:
    ```env
    NEXT_PUBLIC_API_URL=http://localhost:8000/api/coaching-feed/v1
    NEXT_PUBLIC_SOCKET_URL=http://localhost:8000
